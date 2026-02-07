@@ -1,0 +1,173 @@
+/* montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.categories_container {
+    max-width: 1920px;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 360px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-left: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.sidebar-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.category-box {
+    margin-bottom: 15px;
+}
+
+.category-header {
+    background: #111;
+    color: #fff;
+    padding: 8px 10px;
+    font-weight: 500;
+}
+
+.category-list {
+    padding-left: 15px;
+    margin-top: 8px;
+}
+
+.category-list li {
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.category-simple li {
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.section-title {
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+.cards{
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+.apple {
+    width: 338px;
+    height: 238px;
+    border: 1px solid #0f766e;
+    border-radius: 8px;
+    text-align: center;
+    padding: 80px 0px;
+    background-color: #0f766e;
+    color: #ddd;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    background: linear-gradient(to bottom, #0f766e, #000);
+}
+
+
+.filter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    background: #fff;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.filter-left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.result-text {
+    font-size: 14px;
+    color: #444;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    border-radius: 8px;
+}
+
+.filter-tag {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    background: #f3f3f3;
+    border-radius: 16px;
+    font-size: 13px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 133px;
+    border-radius: 8px;
+}
+
+.sort-select {
+    padding: 6px 10px;
+}
+
+.clear-btn {
+    width: 100px;
+    height: 30px;
+    background: none;
+    border: 1px solid #000;
+    color: #555;
+    cursor: pointer;
+    /* margin-top: 60px; */
+    border-radius: 55px;
+
+}
+
+.categories {
+    display: flex;
+    gap: 20px;
+}
+
+.new_cards {
+    padding: 40px 0px;
+}
+
+.cards_new {
+    display: flex;
+    gap: 30px;
+}
+
+.crd_new {
+    width: 338px;
+    height: 466px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.crd_new p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(51, 50, 50);
+}
